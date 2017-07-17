@@ -20,6 +20,11 @@ Welcome to the cent4j wiki!
     yum update
     yum install nginx
 
+### Install Anaconda
+[from official website](https://www.continuum.io/downloads#linux)
+    wget https://repo.continuum.io/archive/Anaconda3-4.4.0-Linux-ppc64le.sh
+    bash Anaconda3-4.4.0-Linux-x86_64.sh 
+
 ### Install php7.1 centos 7.3 from remi:
     rpm -Uvh http://rpms.remirepo.net/enterprise/remi-release-7.rpm
     yum install yum-utils
