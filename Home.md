@@ -22,6 +22,7 @@ Welcome to the cent4j wiki!
 
 ### Install Anaconda
 [from official website](https://www.continuum.io/downloads#linux)
+
     wget https://repo.continuum.io/archive/Anaconda3-4.4.0-Linux-ppc64le.sh
     bash Anaconda3-4.4.0-Linux-x86_64.sh 
 
