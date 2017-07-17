@@ -1,5 +1,11 @@
 Welcome to the cent4j wiki!
 
+### After install
+    yum update
+    rpm -Uvh http://rpms.remirepo.net/enterprise/remi-release-7.rpm
+    yum update
+    yum install bash-completion-extras
+
 ### Install nginx centos 7.3 official:
 [from nginx website](https://www.nginx.com/resources/wiki/start/topics/tutorials/install/)
 
