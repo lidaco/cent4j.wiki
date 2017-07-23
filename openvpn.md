@@ -1,6 +1,11 @@
 ### Open Vpn
+
 [from fedora website](https://fedoraproject.org/wiki/Openvpn)
+
 [from digitalocean website](https://www.digitalocean.com/community/tutorials/how-to-setup-and-configure-an-openvpn-server-on-centos-7)
+
+[from digitalocean website](https://www.digitalocean.com/community/tutorials/how-to-set-up-an-openvpn-server-on-ubuntu-16-04)
+
 
 #### install openvpn
     sudo yum install openvpn
