@@ -61,11 +61,14 @@
     firewall-cmd --direct --passthrough ipv4 -t nat -A POSTROUTING -s 10.8.0.0/24 -o eth0 -j MASQUERADE
     sudo firewall-cmd --direct --passthrough ipv4 -t nat -A POSTROUTING -s 10.8.0.0/24 -o eth0 -j MASQUERADE
 
+
+[fix bug](https://unix.stackexchange.com/questions/149144/configuring-openvpn-to-use-firewalld-instead-of-iptables-on-centos-7)
+
 #### start open vpn
     sudo systemctl status openvpn@server
 
 #### Client Sample
-
+/usr/share/doc/openvpn-*/sample/sample-config-files/client.conf
 
     client
     
