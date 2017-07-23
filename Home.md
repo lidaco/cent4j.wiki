@@ -6,6 +6,11 @@ Welcome to the cent4j wiki!
     yum update
     yum install bash-completion-extras
 
+### Install Tools
+    pip3 install youtube-dl
+    pip3 install speedtest-cli
+    pip2 install gplaycli
+
 ### Install nginx centos 7.3 official:
 [from nginx website](https://www.nginx.com/resources/wiki/start/topics/tutorials/install/)
 
