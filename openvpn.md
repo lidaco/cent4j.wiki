@@ -63,3 +63,45 @@
 
 #### start open vpn
     sudo systemctl status openvpn@server
+
+#### Client Sample
+
+
+    client
+    
+    ;dev tap
+    dev tun
+    
+    ;proto tcp
+    proto udp
+    
+    remote 192.168.1.1 1194
+    resolv-retry infinite
+    nobind
+    persist-key
+    persist-tun
+    
+    ca [inline]
+    cert [inline]
+    key [inline]
+    
+    verb 1
+    keepalive 10 900
+    inactive 3600
+    comp-lzo
+    
+    <ca>
+    -----BEGIN CERTIFICATE-----
+    ...
+    -----END CERTIFICATE-----
+    </ca>
+    <cert>
+    -----BEGIN CERTIFICATE-----
+    ...
+    -----END CERTIFICATE-----
+    </cert>
+    <key>
+    -----BEGIN RSA PRIVATE KEY-----
+    ...
+    -----END RSA PRIVATE KEY-----
+    </key>
